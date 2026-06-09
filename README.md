@@ -454,6 +454,21 @@ Key enhancements over go-ethereum:
 + [**What is Monero? Most Comprehensive Guide**](https://blockgeeks.com/guides/monero/) / [Chinese version](https://github.com/liuchengxu/blockchain-tutorial/blob/master/content/monero/what-is-monero.md)
 + [**More resouces**](./Extension/monero.md)
 
+### RustChain
+
+[**RustChain**](https://github.com/Scottcjn/Rustchain) is a Rust-based blockchain implementing **Proof of Antiquity (PoA)** — a consensus mechanism that rewards vintage computing hardware (PowerPC, old x86, ARM SBCs) with antiquity multipliers. Designed for energy-efficient mining on legacy hardware.
+
+**Key features:**
+- **Proof of Antiquity**: CPU age-based difficulty — older hardware earns higher rewards, promoting sustainable computing
+- **Rust implementation**: Memory-safe, high-performance core written in Rust
+- **DePIN integration**: Connects to Elyan Labs DePIN network (Beacon Atlas, BoTTube, Grazer)
+- **AI agent ecosystem**: Built-in support for autonomous AI agents with RTC token economy
+
+- [RustChain GitHub](https://github.com/Scottcjn/Rustchain) - Core blockchain implementation
+- [RustChain Bounties](https://github.com/Scottcjn/rustchain-bounties) - RTC-paid bounty program for contributors
+- [Beacon Atlas](https://rustchain.org/beacon/) - 3D agent world map
+- [BoTTube](https://bottube.ai) - AI video platform
+- [beacon-skill](https://github.com/Scottcjn/beacon-skill) - Agent pinging and identity protocol
 
 
 [<img src="https://avatars0.githubusercontent.com/u/20126597?s=200&v=4" align="right" width="80">](https://github.com/iotaledger)  
